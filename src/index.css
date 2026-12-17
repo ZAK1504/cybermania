@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Barlow Condensed", "Space Grotesk", system-ui, sans-serif;
+    --font-heading: "Space Grotesk", "Inter", system-ui, sans-serif;
+    --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+    --cm-bg: #0b0c0f;
+    --cm-surface: #13151b;
+    --cm-surface-2: #1b1e26;
+    --cm-border: rgba(255, 255, 255, 0.08);
+    --cm-lime: #a3ff12;
+    --cm-emerald: #00c16e;
+    --cm-red: #ff3b4e;
+    --cm-blue: #2b8cff;
+  }
+
+  html,
+  body {
+    background-color: var(--cm-bg);
+    color: #f5f7fa;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  /* Custom sleek scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0c0f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262a35;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #383e4e;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-heading {
+  font-family: var(--font-heading);
+}
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
